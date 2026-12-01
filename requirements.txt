@@ -1,0 +1,4 @@
+requests>=2.31
+anthropic>=1.0
+# Google スプレッドシートに書くときだけ
+# gspread>=6.0
